@@ -92,7 +92,10 @@ h2,
 h3 {
     font-weight: 600;
 }
-
+main section#coronario .container {
+    background-image: linear-gradient(darkviolet, rgba(0, 0, 0, 0.888));
+    border-radius: 0.5rem;
+}
 main .container-fluid h2 {
     font-size: 1.75rem;
     color: #ffffff;
@@ -143,7 +146,11 @@ main section#coronario .container ul .list-item {
 
 .list-group-item ul {
     margin-top: 0.5rem;
-    padding-left: 1.5rem;
+    padding-left: 1.5rem;    
+}
+
+ul {
+    list-style-type: none;    
 }
 
 .list-group-item li {
